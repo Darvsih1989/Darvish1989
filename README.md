@@ -1,56 +1,59 @@
-# 👋 Hi, I'm Mohammadreza Darvish
+# Hi, I'm Mohammad 👋  
+### Network Automation Engineer | Python Developer | DevOps Enthusiast
 
-### 🚀 DevOps & Network Automation Engineer  
-Python | Linux | Docker | Cisco | MikroTik | FortiGate | Selenium | Playwright | PRTG
-
----
-
-## 🧩 About Me
-I am a self-taught engineer specializing in **DevOps, network automation, and infrastructure scripting**.  
-I build automation tools for:
-
-- Network configuration backups (Cisco, MikroTik, Nexus)
-- Docker-based labs and Linux server automation
-- Web automation & data extraction (Playwright / Selenium)
-- Monitoring automation (PRTG, SNMP, Grafana)
-- Reporting tools (Excel, CSV, PowerPoint, Email automation)
-
-I enjoy solving complex operational problems with clean, reliable, production-ready code.
+I specialize in building automation tools for network environments, focusing on Cisco, MikroTik, and Linux-based systems.  
+I enjoy solving real-world problems using Python, APIs, automation frameworks, and modern DevOps tools.
 
 ---
 
-## 🔧 Skills
-- **Python** (Automation, API, CLI Tools, Async)  
-- **Linux** (Ubuntu, Debian, Bash scripting)  
-- **Docker** (Lab setups, test environments)  
-- **Networking** (Cisco, MikroTik, FortiGate)  
-- **Web Automation** (Playwright, Selenium)  
-- **Monitoring** (PRTG, Grafana, SNMP)  
-- **Version Control** (Git, GitHub)
+## 🚀 About Me
+- 🌐 Network Automation Engineer (Cisco / MikroTik / SNMP / API-based automation)
+- 🐍 Python programmer focused on automation & tooling  
+- 🐧 Linux user (Ubuntu) and open-source enthusiast  
+- 🔧 Experienced with Selenium, Playwright, Flask, Openpyxl  
+- 📡 Working with PRTG, NetFlow Analyzer, FortiGate, and Cisco Nexus  
+- 💼 Open to remote project-based work with international teams  
+- 📘 Self-taught English (fluent)
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Networking:** Cisco IOS/NX-OS, MikroTik RouterOS, NetFlow, SNMP, CDP/LLDP  
+**Languages:** Python (Automation, Scripting, APIs)  
+**Dev Tools:** Git, Linux CLI, Docker, Bash  
+**Automation:** Selenium, Playwright, Cron, REST APIs  
+**Monitoring:** PRTG, NetFlow Analyzer, FortiGate  
+**Data:** Excel automation (Openpyxl), CSV/JSON parsers  
 
 ---
 
 ## 📌 Featured Projects
-Here are some of the automation projects I’m working on:
+Here are some of my practical automation tools:
 
-- 🖧 **Network Automation Toolkit**  
-  Complete suite of Cisco/MikroTik automation scripts  
-  https://github.com/Darvsih1989/network-automation
+🔹 **Network Automation Toolkit**  
+A collection of Python scripts for automating tasks on Cisco and MikroTik devices.  
+➡️ `network-automation`
 
-- 📊 **PRTG Automation & Reporting**  
-  API-based data fetching, Excel/PPT report generation
+🔹 **SNMP OID Executor**  
+Automates SNMP reads across network devices for monitoring and reporting.  
 
-- 🤖 **Web Automation Bots**  
-  Automated login, full-page screenshots, data scraping
+🔹 **Cisco CDP Topology Extractor**  
+Parses CDP output and builds an automated network topology.  
 
----
+🔹 **Excel Row Matcher**  
+A fast Python script for processing and comparing large Excel datasets using Openpyxl.
 
-## 📬 Contact
-If you're interested in working together on a remote, project-based collaboration:
-
-- **Email:** mohamadrezad84@gmail.com  
-- **GitHub:** github.com/Darvsih1989  
+🔹 **Teltonika RUT241 Auto-Config**  
+Automated configuration template generator for RUT241 devices.  
 
 ---
 
-⭐ *I’m available for remote DevOps and network automation projects.*
+## 📫 Contact
+- 📧 Email: **mohamadrezad84@gmail.com**  
+- 🌍 GitHub: **Darvsih1989**  
+- 💼 LinkedIn: *(coming soon — ask me to help create it!)*  
+
+---
+
+### ⭐️ If you find my projects useful, feel free to star or fork.
