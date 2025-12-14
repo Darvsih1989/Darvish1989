@@ -52,7 +52,7 @@ Automated configuration template generator for RUT241 devices.
 ## 📫 Contact
 - 📧 Email: **mohamadrezad84@gmail.com**  
 - 🌍 GitHub: **Darvsih1989**  
-- 💼 LinkedIn: *(coming soon — ask me to help create it!)*  
+- 💼 LinkedIn: *https://www.linkedin.com/in/mohamadreza-darvish*  
 
 ---
 
